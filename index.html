@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Exercise</title>
+    <!-- External CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+    <!-- External JavaScript file - loaded in head, uses DOMContentLoaded -->
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Main heading -->
+    <h1>DOM Exercise - Box Colors</h1>
+    
+    <!-- Controls section for color selection and box creation -->
+    <div class="controls">
+        <!-- Form to set color for all boxes -->
+        <form id="color-form">
+            <label for="color-input">Box Color:</label>
+            <input type="color" id="color-input" value="#3498db">
+            <button type="submit">Set Color</button>
+        </form>
+        <!-- Button to add new boxes -->
+        <button id="new-box-button">Add Box</button>
+    </div>
+    
+    <!-- Container where boxes will be dynamically added -->
+    <div id="box-container"></div>
+</body>
+</html>
