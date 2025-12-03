@@ -2,6 +2,7 @@
 body {
     font-family: Arial, sans-serif;
     padding: 20px;
+    background-color: pink;
 }
 
 /* Controls section styling */
@@ -18,15 +19,15 @@ body {
     padding: 5px 10px;
 }
 
-/* Box container styling */
-#box-container {
+/* Note container styling */
+#note-container {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
-/* Individual box styling */
-.box {
+/* Individual note styling */
+.note {
     width: 100px;
     height: 100px;
     border: 2px solid #333;
